@@ -1,5 +1,5 @@
 {
-  "name": "tcp",
+  "name": "js-tcp",
   "version": "1.0.0",
   "description": "protocol implementation server for tcp",
   "main": "index.js",
